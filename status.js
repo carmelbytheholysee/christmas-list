@@ -12,7 +12,91 @@ window.STATUS = {
     "ts-checker-game-towel": { stock: "in" },
     "ts-lover-house-pillow": { stock: "in" },
     "ts-ttpd-beige-hoodie": {
-      deal: { price: 65.25, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/the-tortured-poets-department-beige-hoodie?variant=43295303729352" },
+      deal: { price: 13.05, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/the-tortured-poets-department-beige-hoodie?variant=43295303729352", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-whos-afraid-of-little-old-me-dark-brown-hoodie": {
+      deal: { price: 11.1, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/whos-afraid-of-little-old-me-dark-brown-hoodie?variant=43637942190280", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-you-dont-get-to-tell-me-about-sad-hoodie": {
+      deal: { price: 11.1, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/you-dont-get-to-tell-me-about-sad-hoodie?variant=43637945925832", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-i-can-fix-him-hoodie": {
+      deal: { price: 13.05, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/i-can-fix-him-hoodie?variant=43704779636936", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-but-daddy-i-love-him-hoodie": {
+      deal: { price: 13.05, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/but-daddy-i-love-him-hoodie?variant=43704799756488", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-gray-embossed-hoodie": {
+      deal: { price: 13.05, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/ttpd-gray-embossed-hoodie?variant=43976126824648", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-eras-beige-hoodie": {
+      deal: { price: 30.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/ttpd-eras-beige-hoodie?variant=44467376193736", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-the-tortured-poets-department-the-manuscript-edition-hoodie": {
+      deal: { price: 15.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/the-tortured-poets-department-the-manuscript-edition-hoodie?variant=43662428373192", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-crewneck-sweater": {
+      deal: { price: 11.31, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/ttpd-crewneck-sweater?variant=43976132231368", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-the-tortured-poets-department-crewneck-sweater": {
+      deal: { price: 11.31, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/the-tortured-poets-department-crewneck-sweater?variant=43295332040904", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-the-tortured-poets-department-black-crewneck": {
+      deal: { price: 13.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/the-tortured-poets-department-black-crewneck?variant=43295307301064", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-eras-white-crewneck": {
+      deal: { price: 13.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/ttpd-eras-white-crewneck?variant=44467391725768", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-i-love-you-its-ruining-my-life-crewneck": {
+      deal: { price: 11.31, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/i-love-you-its-ruining-my-life-crewneck?variant=43637923676360", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-they-forgot-to-come-and-get-me-crewneck": {
+      deal: { price: 9.62, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/they-forgot-to-come-and-get-me-crewneck?variant=43632231645384", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-the-tortured-poets-department-gray-photo-long-sleeve-t-shirt": {
+      deal: { price: 11.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/the-tortured-poets-department-gray-photo-long-sleeve-t-shirt?variant=43662430601416", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-but-daddy-i-love-him-long-sleeve-t-shirt": {
+      deal: { price: 11.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/but-daddy-i-love-him-long-sleeve-t-shirt?variant=43632156639432", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-the-tortured-poets-department-black-photo-t-shirt": {
+      deal: { price: 9.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/the-tortured-poets-department-black-photo-t-shirt?variant=43677993566408", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-the-tortured-poets-department-white-t-shirt": {
+      deal: { price: 7.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/the-tortured-poets-department-white-t-shirt?variant=43295325782216", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-who-are-we-to-fight-the-alchemy-t-shirt": {
+      deal: { price: 9.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/who-are-we-to-fight-the-alchemy-t-shirt?variant=43632145498312", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-and-for-a-fortnight-there-we-were-forever-t-shirt": {
+      deal: { price: 9.0, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/and-for-a-fortnight-there-we-were-forever-t-shirt?variant=43704814338248", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-i-chose-this-cyclone-with-you-t-shirt": {
+      deal: { price: 7.83, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/i-chose-this-cyclone-with-you-t-shirt?variant=43632126361800", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
+      stock: "in",
+    },
+    "ttpd-i-love-you-its-ruining-my-life-loose-baby-t-shirt": {
+      deal: { price: 6.96, store: "Taylor Swift Store", link: "https://store.taylorswift.com/products/i-love-you-its-ruining-my-life-loose-baby-t-shirt?variant=43632105029832", note: "Black Friday price, ends Nov 27 at 12:59 PM ET." },
       stock: "in",
     },
     "nutricost-multivitamin-men": {
