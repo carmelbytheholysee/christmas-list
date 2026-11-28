@@ -260,7 +260,8 @@
   const palette = ["#1d4a35", "#b3263c", "#2a6449", "#8a5a2b", "#3d5a80", "#7a3b5d"];
   const phColor = (s) => palette[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % palette.length];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const isTaken = (id) => !isOwner && claimed.has(id);
+  const GONE = new Set(cfg.items.filter((i) => i.unavailable).map((i) => i.id)); // already given
+  const isTaken = (id) => GONE.has(id) || (!isOwner && claimed.has(id));
   const isMine = (id) => !isOwner && !!myClaims[id] && claimed.has(id);
   const token = () => (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now());
 
@@ -456,7 +457,9 @@
     openId = id;
     const taken = isTaken(id), mine = isMine(id);
     let status = "", actions = "";
-    if (isOwner) {
+    if (GONE.has(id)) {
+      status = `<div class="status no">No Longer Available. This one has already been given.</div>`;
+    } else if (isOwner) {
       status = `<div class="status">This is your list. Claims are hidden from you.</div>`;
       actions = starHTML(it);
     } else if (mine) {
