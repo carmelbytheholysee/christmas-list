@@ -3,12 +3,9 @@
 // stock: "in" | "low" | "out" | "backorder" | "unknown"  (for the exact variant wanted)
 // approx: true when the price came from search results instead of the store page
 window.STATUS = {
-  updated: "2026-11-27",
+  updated: "2026-12-02",
   items: {
-    "apple-watch-series-12": {
-      deal: { price: 359, store: "Best Buy", link: "https://www.bestbuy.com/site/6572728.p", note: "Apple charges the full $399." },
-      stock: "unknown",
-    },
+    "apple-watch-series-12": { stock: "unknown" },
     "ts-checker-game-towel": { stock: "in" },
     "ts-lover-house-pillow": { stock: "in" },
     "ts-ttpd-beige-hoodie": { stock: "in" },
