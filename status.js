@@ -3,7 +3,7 @@
 // stock: "in" | "low" | "out" | "backorder" | "unknown"  (for the exact variant wanted)
 // approx: true when the price came from search results instead of the store page
 window.STATUS = {
-  updated: "2026-12-02",
+  updated: "2026-12-03",
   items: {
     "apple-watch-series-12": { stock: "unknown" },
     "ts-checker-game-towel": { stock: "in" },
@@ -52,7 +52,7 @@ window.STATUS = {
       deal: { price: 15.10, store: "Amazon", link: "https://www.amazon.com/dp/0312428502", note: "40% off on Amazon. Bookshop.org has it for $23.30." },
       stock: "in",
     },
-    "book-sontag-regarding-the-pain-of-others": { stock: "in" },
+    "book-sontag-regarding-the-pain-of-others": { stock: "unknown" },
     "book-infinite-jest": {
       deal: { price: 30.81, store: "Amazon", link: "https://www.amazon.com/dp/0316920045", note: "Bookshop.org has it for $37.28." },
       stock: "in",
@@ -71,7 +71,7 @@ window.STATUS = {
     },
     "book-miami": {
       deal: { price: 16.78, store: "Bookshop.org", link: "https://bookshop.org/book/9780679781806" },
-      stock: "backorder",
+      stock: "in",
     },
     "book-slow-days-fast-company": {
       deal: { price: 16.73, store: "Bookshop.org", link: "https://bookshop.org/book/9781681370088" },
