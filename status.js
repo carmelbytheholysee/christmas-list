@@ -3,7 +3,7 @@
 // stock: "in" | "low" | "out" | "backorder" | "unknown"  (for the exact variant wanted)
 // approx: true when the price came from search results instead of the store page
 window.STATUS = {
-  updated: "2026-12-03",
+  updated: "2026-12-04",
   items: {
     "apple-watch-series-12": { stock: "unknown" },
     "ts-checker-game-towel": { stock: "in" },
