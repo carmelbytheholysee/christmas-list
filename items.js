@@ -70,6 +70,19 @@ window.WISHLIST = {
       ],
     },
     {
+      id: "harman-kardon-onyx-studio-8-blue",
+      name: "Harman Kardon Onyx Studio 8 Bluetooth Speaker, Blue",
+      price: 499.95,
+      category: "Tech",
+      description:
+        "Portable Bluetooth speaker in Blue, with an aluminum handle, auto-calibrating sound, and up to 8 hours of battery. It can pair with a second speaker for stereo.",
+      image: "https://www.harmankardon.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4e88edaf/1_HK_ONYX_STUDIO_8_HERO_BLUE_35458_x2.png?sw=535&sh=535",
+      link: "https://www.harmankardon.com/HKOS8BLUAM.html",
+      vendor: "Harman Kardon",
+      priority: "top",
+      watch: [{ store: "Harman Kardon", url: "https://www.harmankardon.com/HKOS8BLUAM.html", check: "price+stock", variant: "Blue" }],
+    },
+    {
       id: "ts-checker-game-towel",
       name: "Taylor Swift Checker Game Towel",
       price: 65,

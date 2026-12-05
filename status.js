@@ -5,6 +5,10 @@
 window.STATUS = {
   updated: "2026-12-04",
   items: {
+    "harman-kardon-onyx-studio-8-blue": {
+      deal: { price: 99.99, store: "Harman Kardon", link: "https://www.harmankardon.com/HKOS8BLUAM.html", note: "80% off on Harman Kardon's site." },
+      stock: "unknown",
+    },
     "apple-watch-series-12": { stock: "unknown" },
     "ts-checker-game-towel": { stock: "in" },
     "ts-lover-house-pillow": { stock: "in" },
