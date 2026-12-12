@@ -3,7 +3,7 @@
 // stock: "in" | "low" | "out" | "backorder" | "unknown"  (for the exact variant wanted)
 // approx: true when the price came from search results instead of the store page
 window.STATUS = {
-  updated: "2026-12-11",
+  updated: "2026-12-12",
   items: {
     "harman-kardon-onyx-studio-8-blue": {
       deal: { price: 99.99, store: "Harman Kardon", link: "https://www.harmankardon.com/HKOS8BLUAM.html", note: "80% off on Harman Kardon's site." },
@@ -44,8 +44,8 @@ window.STATUS = {
       deal: { price: 27.16, store: "Amazon", link: "https://www.amazon.com/dp/B0CNKW7KFB", approx: true },
     },
     "br-factory-corduroy-bucket-hat": {
-      deal: { price: 20, store: "Banana Republic Factory", link: "https://bananarepublicfactory.gapfactory.com/browse/product.do?pid=11765960110001&vid=1", note: "60% off." },
-      stock: "in",
+      deal: { price: 25, store: "Banana Republic Factory", link: "https://bananarepublicfactory.gapfactory.com/browse/product.do?pid=11765960110001&vid=1", note: "50% off, plus an extra 25% off at checkout." },
+      stock: "unknown",
     },
     "dr-melaxin-s-zinc-patch": {
       deal: { price: 23, store: "YesStyle", link: "https://www.yesstyle.com/en/tcuc.USD/coc.US/info.html/pid.1138026078?cpid=1138026079", note: "Flash sale, ends around Nov 22." },
