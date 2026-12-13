@@ -3,7 +3,7 @@
 // stock: "in" | "low" | "out" | "backorder" | "unknown"  (for the exact variant wanted)
 // approx: true when the price came from search results instead of the store page
 window.STATUS = {
-  updated: "2026-12-12",
+  updated: "2026-12-13",
   items: {
     "harman-kardon-onyx-studio-8-blue": {
       deal: { price: 99.99, store: "Harman Kardon", link: "https://www.harmankardon.com/HKOS8BLUAM.html", note: "80% off on Harman Kardon's site." },
