@@ -3,11 +3,11 @@
 // stock: "in" | "low" | "out" | "backorder" | "unknown"  (for the exact variant wanted)
 // approx: true when the price came from search results instead of the store page
 window.STATUS = {
-  updated: "2026-12-16",
+  updated: "2026-12-21",
   items: {
     "harman-kardon-onyx-studio-8-blue": { stock: "out" },
     "apple-watch-series-12": {
-      deal: { price: 329, store: "Best Buy", link: "https://www.bestbuy.com/site/6572728.p", note: "Best Buy's Gift Ready Deal, $70 off." },
+      deal: { price: 329, store: "Best Buy", link: "https://www.bestbuy.com/site/6572728.p", note: "Best Buy's Last Minute Deal, $70 off." },
       stock: "unknown",
     },
     "ts-checker-game-towel": { stock: "in" },
